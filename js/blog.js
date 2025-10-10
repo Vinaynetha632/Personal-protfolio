@@ -5,6 +5,9 @@ const navLinks = document.getElementById("navLinks");
 if (menuToggle && navLinks) {
 	menuToggle.addEventListener("click", () => {
 		navLinks.classList.toggle("show");
+
+		// change icon between ☰ and ✖
+		menuToggle.textContent = navLinks.classList.contains("show") ? "✖" : "☰";
 	});
 }
 
